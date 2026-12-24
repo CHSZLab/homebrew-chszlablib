@@ -1,8 +1,8 @@
 class Chszlablib < Formula
   desc "Python library for large-scale graph algorithms"
   homepage "https://github.com/CHSZLab/CHSZLabLib"
-  url "https://github.com/CHSZLab/CHSZLabLib/archive/refs/tags/v0.6.2.tar.gz"
-  sha256 "77bf318ef734eb1da37e75b549e9125f4e7db14cef2ad3f66b3132be9187ea7a"
+  url "https://github.com/CHSZLab/CHSZLabLib/archive/refs/tags/v0.6.4.tar.gz"
+  sha256 "3335c45ac72989d618d1813da3743109fd29a72142566c7ee30c60b97a7ea2ba"
   license "MIT"
 
   depends_on "numpy"
@@ -13,8 +13,8 @@ class Chszlablib < Formula
 
     on_arm do
       resource "chszlablib-whl" do
-        url "https://files.pythonhosted.org/packages/b6/77/738a61b5ca8f041c8cee38636446928441e93b6dafeca6da9fc52df7a87a/chszlablib-0.6.2-cp314-cp314-macosx_15_0_arm64.whl", using: :nounzip
-        sha256 "a0a189a8eabe8e31c27302465e6cd0b548b16fcccc00e64cb3fad0a809e78fca"
+        url "https://files.pythonhosted.org/packages/a3/0a/2f35b8c6bf76b86c2927029a327ea63ad6aa6dead7755aacd576f929079c/chszlablib-0.6.4-cp314-cp314-macosx_15_0_arm64.whl", using: :nounzip
+        sha256 "65a2b03f65e627287637d180a50c00c1503e1eea8ab0aa7720e2952edc194d1f"
       end
     end
   end
@@ -22,8 +22,8 @@ class Chszlablib < Formula
   on_linux do
     on_intel do
       resource "chszlablib-whl" do
-        url "https://files.pythonhosted.org/packages/cf/c3/74161f8800ff2141e75484e18fc99ac5e8c29051e61872688b4f55004bd0/chszlablib-0.6.2-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", using: :nounzip
-        sha256 "5e22d3d0fd146288bff9b71d949d2770b32ed64831ee2b14d78ec32312b4139b"
+        url "https://files.pythonhosted.org/packages/d7/92/5707bd4e773639b490bfc3d03ad63170da0d8b714aade471fe99fa7e64fd/chszlablib-0.6.4-cp314-cp314-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl", using: :nounzip
+        sha256 "5c86488dfe9db7e2239324a34cbbda20f58c611228abf6dac620475e06688450"
       end
     end
   end
